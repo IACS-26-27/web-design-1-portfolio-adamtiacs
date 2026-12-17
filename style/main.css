@@ -7,20 +7,29 @@ html {
 
 body {
   /* Change to something you like, but please do customize the font! */
-  font-family: Roboto, "Helvetica Neue", sans-serif;
+  /* AI assistance: Copilot helped set Montserrat as the site-wide font. */
+  font-family: "Montserrat", sans-serif;
   line-height: 1.4;
   /* reset default margins */
   padding: 0;
   margin: 0;
   box-sizing: border-box;
   /* Customize colors! */
-  background: #f0f0f0;
+  /* AI assistance: Copilot helped apply the supplied image as the page background. */
+  background: #f0f0f0 url("../images/Vice_City.png") center center / cover fixed no-repeat;
   color: #333;
 }
+/* AI assistance: Copilot helped apply a pink heading color. */
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #c2188b;
+}
 h2 {
-  color: #0033a0;
   text-decoration: underline;
-  text-decoration-color: #c6093b;
+  text-decoration-color: #c2188b;
   margin-bottom: 8px;
 }
 p {
@@ -31,6 +40,7 @@ main {
   /* Make sure our content can scroll the hero away */
   min-height: 100dvh;
   max-width: 35em; /* choose a width for text */
+  background-color: rgba(255, 255, 255, 0.88);
   line-height: 1.8; /* choose a line spacing */
   font-size: 18px; /* choose a font size */
   margin: 0 auto; /* center the content */
