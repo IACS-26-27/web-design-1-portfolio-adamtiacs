@@ -5,12 +5,18 @@
 .hero {
   box-sizing: border-box;
   width: 100%;
-  min-height: 100dvh;
-  background: transparent;
+  margin: 0 auto;
+  min-height: 384px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background:
+    linear-gradient(90deg, rgba(20, 10, 30, 0.65), transparent),
+    url("../images/Vice_City.png") center / cover;
   color: white;
-  font-weight: bold;
-  font-size: 30px;
-  text-align: center;
+  text-align: left;
 }
 .hero a {
   color: white;
@@ -20,7 +26,7 @@
 .hero .page-nav {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 0.75rem;
   margin-block-end: 2rem;
   font-size: 1rem;
@@ -39,7 +45,6 @@
   color: #0033a0;
 }
 
-/* A little "activation" to demonstrate JS is working in the template */
 .hero {
   transition: background 0.5s;
 }
@@ -51,17 +56,73 @@
   text-decoration-color: #0033a0;
 }
 
-@media (max-width: 800px) {
+.hero h1 {
+  max-width: 12ch;
+  margin: 0;
+  font-size: clamp(48px, 8vw, 96px);
+  line-height: 1.2;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 767px) {
   .hero {
-    font-size: 45px;
+    align-items: center;
+    text-align: center;
+  }
+  .hero .page-nav {
+    justify-content: center;
+  }
+  .hero h1 {
+    text-align: center;
   }
 }
 
-@media (min-width: 801px) {
+@media (min-width: 768px) and (max-width: 1399px) {
   .hero {
-    font-size: 75px;
+    min-height: 432px;
+    padding: 40px;
+  }
+  .hero h1 {
+    font-size: clamp(64px, 8vw, 88px);
   }
 }
 
-.hero h1 { font-size: clamp(2rem, 9vw, 5rem); overflow-wrap: anywhere; }
-.hero { padding: 2rem 1rem; }
+@media (min-width: 1400px) {
+  .hero {
+    min-height: 520px;
+    padding: 56px;
+  }
+  .hero h1 {
+    max-width: 10ch;
+    font-size: 96px;
+  }
+}
+
+/* AI assistance: Copilot adapted the previous heading entrance animation. */
+.page-wrapper > header h1,
+.page-wrapper > header h2 {
+  animation: hero-heading-enter 700ms ease-out both;
+}
+
+.page-wrapper > header h2 {
+  animation-delay: 150ms;
+}
+
+@keyframes hero-heading-enter {
+  from {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-wrapper > header h1,
+  .page-wrapper > header h2 {
+    animation: none;
+  }
+}
