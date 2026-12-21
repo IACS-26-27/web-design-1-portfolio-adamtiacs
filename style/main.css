@@ -52,6 +52,18 @@ p {
   margin-top: 0;
 }
 
+/* AI assistance: Copilot adapted the previous content-link highlight. */
+.page-wrapper main a {
+  color: #6b247f;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+.page-wrapper main a:hover,
+.page-wrapper main a:focus-visible {
+  color: #fff;
+  background-color: #9d43d2;
+  cursor: pointer;
+}
+
 main {
   /* Make sure our content can scroll the hero away */
   max-width: 35em; /* choose a width for text */
@@ -63,4 +75,8 @@ main {
 
 main { padding: 1rem; overflow-wrap: anywhere; }
 a:focus-visible { outline: 3px solid #b54708; outline-offset: 4px; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .hero { transition: none; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero { transition: none; }
+  .page-wrapper main a { transition: none; }
+}
