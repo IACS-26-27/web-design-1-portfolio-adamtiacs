@@ -73,7 +73,7 @@ main {
   margin: 0 auto; /* center the content */
 }
 
-main { padding: 1rem; overflow-wrap: anywhere; }
+main { padding: 16px; overflow-wrap: anywhere; }
 a:focus-visible { outline: 3px solid #b54708; outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
