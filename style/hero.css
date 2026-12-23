@@ -78,6 +78,11 @@
   overflow-wrap: anywhere;
 }
 
+.project-detail-page .hero h1 {
+  max-width: 20ch;
+  font-size: clamp(36px, 6vw, 64px);
+}
+
 @media (max-width: 767px) {
   .hero {
     align-items: center;
