@@ -7,35 +7,76 @@ html {
 
 body {
   /* Change to something you like, but please do customize the font! */
-  font-family: Roboto, "Helvetica Neue", sans-serif;
+  /* AI assistance: Copilot helped adapt the prior Poppins typography. */
+  font-family: "Poppins", sans-serif;
   line-height: 1.4;
   /* reset default margins */
   padding: 0;
   margin: 0;
   box-sizing: border-box;
   /* Customize colors! */
+  /* AI assistance: Copilot moved the supplied image into the page header. */
   background: #f0f0f0;
   color: #333;
 }
+/* AI assistance: Copilot adapted the old centered white page wrapper. */
+.page-wrapper {
+  box-sizing: border-box;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+  display: grid;
+  gap: 24px;
+  background: #fff;
+}
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+}
+/* AI assistance: Copilot helped apply a pink heading color. */
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #B81D72;;
+}
 h2 {
-  color: #0033a0;
   text-decoration: underline;
-  text-decoration-color: #c6093b;
+  text-decoration-color: #B81D72;
   margin-bottom: 8px;
 }
 p {
   margin-top: 0;
 }
 
+/* AI assistance: Copilot adapted the previous content-link highlight. */
+.page-wrapper main a {
+  color: #6b247f;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+.page-wrapper main a:hover,
+.page-wrapper main a:focus-visible {
+  color: #fff;
+  background-color: #9d43d2;
+  cursor: pointer;
+}
+
 main {
   /* Make sure our content can scroll the hero away */
-  min-height: 100dvh;
   max-width: 35em; /* choose a width for text */
+  background-color: transparent;
   line-height: 1.8; /* choose a line spacing */
   font-size: 18px; /* choose a font size */
   margin: 0 auto; /* center the content */
 }
 
-main { padding: 1rem; overflow-wrap: anywhere; }
+main { padding: 16px; overflow-wrap: anywhere; }
 a:focus-visible { outline: 3px solid #b54708; outline-offset: 4px; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .hero { transition: none; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero { transition: none; }
+  .page-wrapper main a { transition: none; }
+}
