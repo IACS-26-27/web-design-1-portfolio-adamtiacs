@@ -67,6 +67,17 @@ main h2 {
   text-underline-offset: 6px;
 }
 
+.page-wrapper main h2 a,
+.page-wrapper main h2 a:hover,
+.page-wrapper main h2 a:focus-visible {
+  color: inherit;
+}
+
+.page-wrapper main h2 a:hover,
+.page-wrapper main h2 a:focus-visible {
+  background-color: transparent;
+}
+
 main h3 {
   margin: 20px 0 8px;
   font-size: clamp(20px, 3vw, 24px);
