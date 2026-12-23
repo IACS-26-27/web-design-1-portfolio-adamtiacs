@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="./style/hero.css" />
     <link rel="stylesheet" href="./style/main.css" />
   </head>
-  <body class="project-detail-page">
+  <body class="project-detail-page project-embed-page">
     <div class="page-wrapper">
       <header class="hero">
         <nav class="page-nav" aria-label="Main navigation">
@@ -23,8 +23,91 @@
       </header>
       <main>
         <section>
-          <h2>Project details</h2>
-          <p>FIXME — Link your published design and, once available, your shared gallery design URL. Add your real published page and source repository links here.</p>
+          <div class="project-heading-row">
+            <h2>Project details</h2>
+            <a
+              class="project-repo-button"
+              href="https://github.com/IACS-26-27/web-design-1-css-zen-garden-adamtiacs"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Repo link</a>
+          </div>
+          <p>FIXME — Describe the choices you made for each design and what you learned from them.</p>
+          <!-- AI assistance: Copilot added toggles for the student-provided Zen Garden designs. -->
+          <button
+            class="project-open-button project-embed-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="zen-vice-news"
+            data-show-label="Show Vice News"
+            data-hide-label="Hide Vice News"
+            hidden
+          >Show Vice News</button>
+          <div class="project-embed" id="zen-vice-news" hidden>
+            <iframe
+              data-src="https://zen-garden.innovationcharter.org/#26-27-adamtiacs--style"
+              title="Vice News CSS Zen Garden preview"
+              loading="lazy"
+            ></iframe>
+          </div>
+          <p>
+            <a
+              class="project-open-button"
+              href="https://zen-garden.innovationcharter.org/#26-27-adamtiacs--style"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Open in new tab</a>
+          </p>
+
+          <button
+            class="project-open-button project-embed-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="zen-vice-architect"
+            data-show-label="Show Vice Architech"
+            data-hide-label="Hide Vice Architech"
+            hidden
+          >Show Vice Architech</button>
+          <div class="project-embed" id="zen-vice-architect" hidden>
+            <iframe
+              data-src="https://zen-garden.innovationcharter.org/#26-27-adamtiacs-style2--style2"
+              title="Vice Architech CSS Zen Garden preview"
+              loading="lazy"
+            ></iframe>
+          </div>
+          <p>
+            <a
+              class="project-open-button"
+              href="https://zen-garden.innovationcharter.org/#26-27-adamtiacs-style2--style2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Open in new tab</a>
+          </p>
+
+          <button
+            class="project-open-button project-embed-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="zen-minimalistic-vice"
+            data-show-label="Show Minimalistic Vice"
+            data-hide-label="Hide Minimalistic Vice"
+            hidden
+          >Show Minimalistic Vice</button>
+          <div class="project-embed" id="zen-minimalistic-vice" hidden>
+            <iframe
+              data-src="https://zen-garden.innovationcharter.org/#26-27-adamtiacs-style3--style3"
+              title="Minimalistic Vice CSS Zen Garden preview"
+              loading="lazy"
+            ></iframe>
+          </div>
+          <p>
+            <a
+              class="project-open-button"
+              href="https://zen-garden.innovationcharter.org/#26-27-adamtiacs-style3--style3"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Open in new tab</a>
+          </p>
         </section>
       </main>
     </div>
