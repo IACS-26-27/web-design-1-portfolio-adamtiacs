@@ -19,3 +19,23 @@ if (projectBackButton && document.referrer) {
     });
   }
 }
+
+// The game toggle loads the embed only when the visitor opens it.
+const gameToggleButton = document.querySelector(".project-game-toggle");
+const gameEmbed = document.querySelector("#project-game");
+const gameFrame = gameEmbed?.querySelector("iframe");
+
+if (gameToggleButton && gameEmbed && gameFrame) {
+  gameToggleButton.hidden = false;
+
+  gameToggleButton.addEventListener("click", () => {
+    const openingGame = gameEmbed.hidden;
+    gameEmbed.hidden = !openingGame;
+    gameToggleButton.setAttribute("aria-expanded", String(openingGame));
+    gameToggleButton.textContent = openingGame ? "Hide game" : "Show game";
+
+    if (openingGame && !gameFrame.hasAttribute("src")) {
+      gameFrame.src = gameFrame.dataset.src;
+    }
+  });
+}

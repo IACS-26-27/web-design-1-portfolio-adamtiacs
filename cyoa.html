@@ -33,10 +33,17 @@
             >Repo link</a>
           </div>
           <p>FIXME — Explain how you designed the choices. Add your live project and source links.</p>
-          <!-- AI assistance: Copilot embedded the student-provided CYOA project. -->
-          <div class="project-embed">
+          <!-- AI assistance: Copilot added a toggle for the student-provided CYOA embed. -->
+          <button
+            class="project-open-button project-game-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="project-game"
+            hidden
+          >Show game</button>
+          <div class="project-embed" id="project-game" hidden>
             <iframe
-              src="https://iacs-26-27.github.io/web-design-1-cyoa-group-3/"
+              data-src="https://iacs-26-27.github.io/web-design-1-cyoa-group-3/"
               title="Choose Your Own Adventure game"
               loading="lazy"
             ></iframe>
