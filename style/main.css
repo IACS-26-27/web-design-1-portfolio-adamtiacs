@@ -107,7 +107,15 @@ main p {
   border: 0;
 }
 
-.page-wrapper main .project-open-button {
+.project-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.page-wrapper main .project-open-button,
+.page-wrapper main .project-repo-button {
   display: inline-block;
   margin: 16px 0;
   padding: 10px 16px;
@@ -120,7 +128,9 @@ main p {
 }
 
 .page-wrapper main .project-open-button:hover,
-.page-wrapper main .project-open-button:focus-visible {
+.page-wrapper main .project-open-button:focus-visible,
+.page-wrapper main .project-repo-button:hover,
+.page-wrapper main .project-repo-button:focus-visible {
   background: #9d43d2;
   color: #fff;
 }
