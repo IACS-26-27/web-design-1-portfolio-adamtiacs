@@ -39,6 +39,7 @@
             type="button"
             aria-expanded="false"
             aria-controls="project-game"
+            data-open-action="project-game-open-action"
             data-show-label="Show game"
             data-hide-label="Hide game"
             hidden
@@ -50,7 +51,7 @@
               loading="lazy"
             ></iframe>
           </div>
-          <p>
+          <p id="project-game-open-action" hidden>
             <a
               class="project-open-button"
               href="https://iacs-26-27.github.io/web-design-1-cyoa-group-3/"
@@ -58,6 +59,16 @@
               rel="noopener noreferrer"
             >Open in new tab</a>
           </p>
+          <noscript>
+            <p>
+              <a
+                class="project-open-button"
+                href="https://iacs-26-27.github.io/web-design-1-cyoa-group-3/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Open in new tab</a>
+            </p>
+          </noscript>
         </section>
       </main>
     </div>

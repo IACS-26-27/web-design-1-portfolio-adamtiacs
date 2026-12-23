@@ -29,10 +29,19 @@ document.querySelectorAll(".project-embed-toggle").forEach((toggle) => {
 
   const embed = document.getElementById(embedId);
   const frame = embed?.querySelector("iframe");
+  const openActionId = toggle.dataset.openAction;
+  const openAction = openActionId ? document.getElementById(openActionId) : null;
   const showLabel = toggle.dataset.showLabel;
   const hideLabel = toggle.dataset.hideLabel;
 
-  if (!embed || !frame || !frame.dataset.src || !showLabel || !hideLabel) {
+  if (
+    !embed ||
+    !frame ||
+    !frame.dataset.src ||
+    !openAction?.querySelector("a.project-open-button") ||
+    !showLabel ||
+    !hideLabel
+  ) {
     throw new Error(`Project preview toggle "${embedId}" is missing required embed data.`);
   }
 
@@ -40,6 +49,7 @@ document.querySelectorAll(".project-embed-toggle").forEach((toggle) => {
   toggle.addEventListener("click", () => {
     const openingEmbed = embed.hidden;
     embed.hidden = !openingEmbed;
+    openAction.hidden = !openingEmbed;
     toggle.setAttribute("aria-expanded", String(openingEmbed));
     toggle.textContent = openingEmbed ? hideLabel : showLabel;
 

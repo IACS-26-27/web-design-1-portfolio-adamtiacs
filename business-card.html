@@ -39,6 +39,7 @@
             type="button"
             aria-expanded="false"
             aria-controls="business-card-project"
+            data-open-action="business-card-open-action"
             data-show-label="Show business card"
             data-hide-label="Hide business card"
             hidden
@@ -50,7 +51,7 @@
               loading="lazy"
             ></iframe>
           </div>
-          <p>
+          <p id="business-card-open-action" hidden>
             <a
               class="project-open-button"
               href="https://iacs-26-27.github.io/web-design-1-business-card-adamtiacs/"
@@ -58,6 +59,16 @@
               rel="noopener noreferrer"
             >Open in new tab</a>
           </p>
+          <noscript>
+            <p>
+              <a
+                class="project-open-button"
+                href="https://iacs-26-27.github.io/web-design-1-business-card-adamtiacs/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Open in new tab</a>
+            </p>
+          </noscript>
         </section>
       </main>
     </div>

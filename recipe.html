@@ -39,6 +39,7 @@
             type="button"
             aria-expanded="false"
             aria-controls="recipe-project"
+            data-open-action="recipe-open-action"
             data-show-label="Show recipe"
             data-hide-label="Hide recipe"
             hidden
@@ -50,7 +51,7 @@
               loading="lazy"
             ></iframe>
           </div>
-          <p>
+          <p id="recipe-open-action" hidden>
             <a
               class="project-open-button"
               href="https://iacs-26-27.github.io/web-design-1-recipe-assignment-adamtiacs/"
@@ -58,6 +59,16 @@
               rel="noopener noreferrer"
             >Open in new tab</a>
           </p>
+          <noscript>
+            <p>
+              <a
+                class="project-open-button"
+                href="https://iacs-26-27.github.io/web-design-1-recipe-assignment-adamtiacs/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Open in new tab</a>
+            </p>
+          </noscript>
         </section>
       </main>
     </div>
