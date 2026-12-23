@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="./style/hero.css" />
     <link rel="stylesheet" href="./style/main.css" />
   </head>
-  <body class="project-detail-page cyoa-page">
+  <body class="project-detail-page project-embed-page">
     <div class="page-wrapper">
       <header class="hero">
         <nav class="page-nav" aria-label="Main navigation">
@@ -35,10 +35,12 @@
           <p>FIXME — Explain how you designed the choices. Add your live project and source links.</p>
           <!-- AI assistance: Copilot added a toggle for the student-provided CYOA embed. -->
           <button
-            class="project-open-button project-game-toggle"
+            class="project-open-button project-embed-toggle"
             type="button"
             aria-expanded="false"
             aria-controls="project-game"
+            data-show-label="Show game"
+            data-hide-label="Hide game"
             hidden
           >Show game</button>
           <div class="project-embed" id="project-game" hidden>

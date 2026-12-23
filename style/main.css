@@ -96,7 +96,7 @@ main p {
   background: #fff;
 }
 
-.cyoa-page main {
+.project-embed-page main {
   max-width: none;
 }
 
@@ -136,6 +136,11 @@ main p {
 .page-wrapper main .project-repo-button:focus-visible {
   background: #9d43d2;
   color: #fff;
+}
+
+.page-wrapper main .project-embed-toggle[hidden],
+.project-embed[hidden] {
+  display: none;
 }
 
 .projects-page #projects {

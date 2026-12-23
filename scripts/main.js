@@ -20,22 +20,31 @@ if (projectBackButton && document.referrer) {
   }
 }
 
-// The game toggle loads the embed only when the visitor opens it.
-const gameToggleButton = document.querySelector(".project-game-toggle");
-const gameEmbed = document.querySelector("#project-game");
-const gameFrame = gameEmbed?.querySelector("iframe");
+// Project previews load only when a visitor opens them.
+document.querySelectorAll(".project-embed-toggle").forEach((toggle) => {
+  const embedId = toggle.getAttribute("aria-controls");
+  if (!embedId) {
+    throw new Error("A project preview toggle is missing its controlled embed ID.");
+  }
 
-if (gameToggleButton && gameEmbed && gameFrame) {
-  gameToggleButton.hidden = false;
+  const embed = document.getElementById(embedId);
+  const frame = embed?.querySelector("iframe");
+  const showLabel = toggle.dataset.showLabel;
+  const hideLabel = toggle.dataset.hideLabel;
 
-  gameToggleButton.addEventListener("click", () => {
-    const openingGame = gameEmbed.hidden;
-    gameEmbed.hidden = !openingGame;
-    gameToggleButton.setAttribute("aria-expanded", String(openingGame));
-    gameToggleButton.textContent = openingGame ? "Hide game" : "Show game";
+  if (!embed || !frame || !frame.dataset.src || !showLabel || !hideLabel) {
+    throw new Error(`Project preview toggle "${embedId}" is missing required embed data.`);
+  }
 
-    if (openingGame && !gameFrame.hasAttribute("src")) {
-      gameFrame.src = gameFrame.dataset.src;
+  toggle.hidden = false;
+  toggle.addEventListener("click", () => {
+    const openingEmbed = embed.hidden;
+    embed.hidden = !openingEmbed;
+    toggle.setAttribute("aria-expanded", String(openingEmbed));
+    toggle.textContent = openingEmbed ? hideLabel : showLabel;
+
+    if (openingEmbed && !frame.hasAttribute("src")) {
+      frame.src = frame.dataset.src;
     }
   });
-}
+});
